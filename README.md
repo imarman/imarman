@@ -4,8 +4,7 @@
 ### 👋 Hi there, welcome! 🥳
 
 - I am Arman.
-- A self-taught back-end programmer 🚀
-- Strive to become a full-stack engineer 🔥
+- A self-taught full-stack engineer 🚀
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love to make friends. so if you have any ideas, we can discuss together!</b></em>
 
